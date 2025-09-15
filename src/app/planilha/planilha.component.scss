@@ -1,0 +1,35 @@
+.card-planilha {
+    background-color: var(--aqua-secundario);
+    padding: 5em;
+    border-radius: 16px;
+}
+
+.botoes {
+    margin-top: 16px;
+    display: flex;
+    justify-content: center;
+}
+
+.botao-upload {
+    background-color: var(--azul-escuro-detalhe);
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    cursor: pointer;
+}
+
+.botao-upload:hover {
+    background-color: #6CADD3;
+}
+
+.upload-icon {
+    width: 60%;
+    height: 60%;
+    object-fit: contain;
+    filter: invert(100%);
+}

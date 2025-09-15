@@ -1,1 +1,11 @@
-/* You can add global styles to this file, and also import other style files */
+/* Cores globais */
+:root {
+    --aqua-principal: #78B9B5;
+    --aqua-secundario: #0F828C;
+    --azul-claro-terc: #065084;
+    --azul-escuro-detalhe: #320A6B;
+}
+
+body {
+    background-color: var(--aqua-principal);
+}

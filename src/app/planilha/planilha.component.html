@@ -1,0 +1,16 @@
+<div class="card-planilha">
+    <!-- planilha aqui -->
+    <header class="card-header"><h3>Planilha aqui</h3></header>
+    <div #spreadsheet></div>
+    
+</div>
+<div class="botoes">
+    <div class="botao-upload">
+        <img src="/imagens/nuvem-upload.png" class="upload-icon" (click)="fileInput.click()">
+        <input type="file"
+        #fileInput
+        style="display: none;"
+        accept=".xlsx,.xls,.ods"
+        (change)="lerPlanilha($event)">
+    </div>
+</div>
